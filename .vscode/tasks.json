@@ -16,6 +16,7 @@
     "-O2",
     "-DNDEBUG",
     "gb",
+    "-Werror",
     "${file}",
     "-o",
     "${fileDirname}/${fileBasenameNoExtension}"
